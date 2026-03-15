@@ -5,13 +5,22 @@ Our application is a web-based Expenses Planner that allows individuals to track
 
 ## Storyboard
 https://share.balsamiq.com/c/1uwoBWLmrwscrsd6NBz7sn.jpg
+-For the UI, maybe you could incorporate a percentage bar/graph to show how close you are to reaching the goal for the one budget that updates. I believe that users would appreciate seeing this graph in front of them rather than just the amount left so they feel the progress being made-
+-Considering users will use this app to help them budget, you should add a sign in screen for profile creation. The security aspect will be very important.-
 
 ## User Stories 
 - As a user, I want to be able to create an account and log in so that I can securely access my expense data.<br>
+- Then I would not have to worry about my data being seen by everyone
 - As a user, I want to be able to add new transactions (income and expenses) with details such as amount, date, category, and description so that I can keep track of my spending.<br>
+-Then I will be able to know what I can save versus spend.
 - As a user, I want to be able to view my transactions in a list format and filter them by date, category, or amount so that I can easily analyze my spending habits.<br>
+-Then I will be able to notice good and bad tendencies that I can work on to help budget better
 - As a user, I want to be able to set a monthly budget for each category so that I can manage my finances better and avoid overspending.<br>
+-Then I won't have to be as worried coming ot the end of the month
 - As a user, I want to easily see when I am close to reaching my budget limit for a category so that I can adjust my spending accordingly.
+- Then I will be able to provide transactions to other budgets knowing I have closed some out already.
+
+
 
 ## Class Diagram 
 https://uml.planttext.com/plantuml/png/XLDDJyCm3BttLqGzmT0cTkrfi1MnmyR4DWcEMMfAf7mfSOGcn7ydJJ_MRXDSAllPB-_9TcSEgKKlHP8mGPqZUmUMV2U4Z8aFuRB8o7w_N4H0KGaPsQBbgem0ICh5037XZIzjYsVgFdk5EsAXv0x1tjp6LEYIgrEiFJQ9DmL5s5ZzmGK4xASrjhDKESgGQzNumnCoi4cbzWepiW369HKHgnuDIFZMAJXckQce0_juDA6j9xKBGFJ5B0Jom6IJ52001rRdeLXgUsnyiYRzQvQjG4iT29s1jM0Fx8GVVL42DhA7c0n4fLOOrl8ErAwgC8A2IuuF5pCBZgXWNWIPhG7LxgS3Nwlbg-2-Dd2vfISkiBkbHhbRG3kJh1lMF_EdneXZ_MGj2ChByyuejbpFNrPv2FAtJRxUvbLplEfqcfBncAJtayaexLElbJjRLshrc9EaVvBfgEwOzgZT7VJeqnDz1gge_hnV
